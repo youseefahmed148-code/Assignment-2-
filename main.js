@@ -136,3 +136,11 @@
 // console.log(directoryExists("./notes.txt"));
 //===================================================================
 // Q 17
+// function getSystemInfo() {
+//   return {
+//     Platform: process.platform,
+//     Arch: process.arch
+//   };
+// }
+// console.log(getSystemInfo());
+
